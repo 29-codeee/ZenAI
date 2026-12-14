@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🧘‍♀️ ZenAI - AI-Powered Yoga Assistant
 
 <div align="center">
@@ -198,7 +197,7 @@ graph TD
         Database[(🗄️ SQLite - yoga.db)]:::db
     end
 
-    subgraph AI_Core [� AI Intelligence Layer]
+    subgraph AI_Core [🧠 AI Intelligence Layer]
         direction TB
         Ollama[🦙 Ollama Local LLM<br/>Phi-4 Mini]:::llm
         CloudAI[☁️ Cloud Providers<br/>Gemini / OpenRouter]:::llm
